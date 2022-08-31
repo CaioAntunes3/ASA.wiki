@@ -1,1 +1,1 @@
-Quem somos?
+''
