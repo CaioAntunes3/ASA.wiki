@@ -1,13 +1,13 @@
 # Equipe
 
-Caio Antunes Duarte de Oliveira:
+**Caio Antunes Duarte de Oliveira:**
 
 * Formação: Bacharolado em Ciencia da Computação na Universidade Presbiteriana Mackenzie;
 * 5 anos na area da contrução de banco de dados;
 * Programador full stack com conhecimento em Python, C++, C e SQL.
 
 
-Luiz Felipe Almeida:
+**Luiz Felipe Almeida:**
 
 Formação: Bacharolado em Ciencia da Computação na Universidade Presbiteriana Mackenzie;
 
